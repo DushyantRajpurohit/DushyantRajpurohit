@@ -38,6 +38,17 @@ Compares any two Formula 1 drivers using real car telemetry: speed traces, live 
 
 `Python` `FastF1` `NumPy` `pytest`
 
+## Open source
+
+Merged fixes to tools I use:
+
+- **[FastF1](https://github.com/theOehrly/Fast-F1)**, the Python package for F1 timing data: live-timing recording with `no_auth=True` failed with "access_token_factory is not function". Fixed in [#991](https://github.com/theOehrly/Fast-F1/pull/991).
+- **[OpenF1](https://github.com/br-g/openf1)**, the open F1 data API: the session replay tool couldn't unpack its archive with Windows' built-in tar. Fixed in [#527](https://github.com/br-g/openf1/pull/527).
+- **[PhoneBox](https://github.com/ersinkoc/phonebox)**, a desk panel app for Windows, Linux and macOS (C#/.NET):
+  - Found the root cause of the Discord login failures by testing against the real Discord app. Added a hint telling users where to add the missing redirect in [#380](https://github.com/ersinkoc/phonebox/pull/380).
+  - Fixed a test that failed when the temp path contains a space ([#402](https://github.com/ersinkoc/phonebox/pull/402)) and refused connections in the UI-test server on Windows ([#405](https://github.com/ersinkoc/phonebox/pull/405)).
+  - Co-wrote the read-only Discord chat view with new-message dots, shipped in 0.9.28 via [#433](https://github.com/ersinkoc/phonebox/pull/433).
+
 ## Tech stack
 
 - **ML and data:** PyTorch · TensorFlow · scikit-learn · LightGBM · OpenCV · Pandas · NumPy
